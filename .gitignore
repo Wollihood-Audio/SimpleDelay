@@ -1,0 +1,30 @@
+# Build
+build/
+cmake-build-*/
+out/
+
+# JUCE
+JUCE/
+*.jucer
+
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+x64/
+Debug/
+Release/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+
+# Allgemein
+*.user
+*.aps
+*.suo
+*.log
